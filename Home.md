@@ -6,8 +6,8 @@ This component has only one function: rename of: a variable, method, etc of the 
 
 Contains:
 * [Main Functionality, Rename](https://github.com/BernardoFLRibeiro/pt.iscte.pidesco.refactor/wiki/Main-Functionality,-Rename)
-* One Service,
-* and One ExtensionPoint
+* [One Service,](https://github.com/BernardoFLRibeiro/pt.iscte.pidesco.refactor/wiki/Service)
+* [and One ExtensionPoint](https://github.com/BernardoFLRibeiro/pt.iscte.pidesco.refactor/wiki/Extension-Point)
 
 
 
